@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A question for Angel</title>
+<meta name="claude:search" content="A playful doodle-style invitation with stick figures. Angel introduces herself, her friend Abdulrazak agrees, then a stick man hands a flower to a stick girl while asking her on a date. The No button dodges around and becomes a second Yes; Yes opens WhatsApp.">
+<style>
+:root{--bg:#fff7f0;--ink:#2b2b2b;--card:#ffffff;--accent:#e8557a;--green:#3fa65b;--line:#2b2b2b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1a1f;--ink:#f3eee8;--card:#2a2730;--line:#f3eee8}}
+:root[data-theme="dark"]{--bg:#1c1a1f;--ink:#f3eee8;--card:#2a2730;--line:#f3eee8}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Comic Sans MS","Chalkboard SE","Segoe Print",cursive,sans-serif;text-align:center;padding:16px}
+main{max-width:460px;margin:0 auto}
+section{margin:18px 0 34px}
+.bubble{background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:14px 16px;font-size:18px;line-height:1.45;position:relative;margin-bottom:14px}
+.bubble:after{content:"";position:absolute;bottom:-12px;left:50%;margin-left:-10px;border:10px solid transparent;border-top-color:var(--line);border-bottom:0}
+svg{width:150px;height:200px;overflow:visible}
+svg.wide{width:100%;max-width:340px;height:auto}
+svg *{stroke:var(--line);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+svg .fill{fill:var(--card)}
+svg .skirt{fill:var(--accent)}
+svg .petal{fill:#ff8fb0;stroke-width:2.5}
+svg .core{fill:#ffd54a;stroke-width:2.5}
+svg .stem{stroke:var(--green)}
+.who{font-size:14px;opacity:.75;margin-top:2px}
+.leg{transform-box:fill-box;transform-origin:top center;animation:walk .7s ease-in-out infinite alternate}
+.leg.b{animation-delay:-.7s}
+@keyframes walk{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+.walker{animation:stroll 3s ease-in-out infinite alternate;display:inline-block}
+@keyframes stroll{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
+.flower{transform-box:fill-box;transform-origin:left center;animation:wob 1.6s ease-in-out infinite alternate}
+@keyframes wob{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+h2{font-size:24px;margin:0 0 10px}
+#arena{position:relative;height:190px}
+button{font:inherit;font-size:20px;font-weight:bold;border:none;border-radius:999px;padding:12px 30px;cursor:pointer;color:#fff;position:absolute;transition:left .25s,top .25s}
+#yes{background:var(--green);left:12%;top:60px}
+#no{background:#d9534f;left:58%;top:60px}
+#msg{min-height:24px;font-size:15px;opacity:.8;margin:6px 0 0}
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <div class="bubble">“My name is <b>Angel</b>.<br>I am a bush girl from Taraba…<br>I have 40 boyfriends and homeboys…<br>But I am friends with the best person in the whole world…<br><b>Abdulrazak</b> 💚”</div>
+    <svg viewBox="0 0 150 200" aria-label="Stick girl Angel">
+      <circle class="fill" cx="75" cy="40" r="24"/>
+      <path d="M52 34c4-18 42-18 46 0"/>
+      <path d="M99 38c14 4 14 24 4 30"/>
+      <circle cx="67" cy="42" r="1"/><circle cx="83" cy="42" r="1"/>
+      <path d="M68 52q7 6 14 0"/>
+      <path d="M75 64v50"/>
+      <path d="M75 78l-30 22M75 78l30 -10"/>
+      <path class="skirt" d="M75 108l-28 36h56z"/>
+      <path d="M62 144v38M88 144v38"/>
+    </svg>
+    <div class="who">Angel</div>
+  </section>
+
+  <section>
+    <div class="bubble">“Yes, that’s true, she loves salad and walking around.” 🥗</div>
+    <div class="walker">
+    <svg viewBox="0 0 150 200" aria-label="Stick man Abdulrazak walking">
+      <circle class="fill" cx="75" cy="40" r="24"/>
+      <path d="M53 34c6-16 38-16 44 0"/>
+      <circle cx="67" cy="42" r="1"/><circle cx="83" cy="42" r="1"/>
+      <path d="M68 52q7 6 14 0"/>
+      <path d="M75 64v56"/>
+      <path d="M75 80l-26 24M75 80l28 20"/>
+      <path class="leg" d="M75 120l-10 62"/>
+      <path class="leg b" d="M75 120l10 62"/>
+    </svg>
+    </div>
+    <div class="who">Abdulrazak</div>
+  </section>
+
+  <section>
+    <h2>Would you like to go on a full date with me? 💐</h2>
+    <svg class="wide" viewBox="0 0 340 200" aria-label="Abdulrazak holding a flower out to Angel">
+      <!-- him -->
+      <circle class="fill" cx="70" cy="40" r="24"/>
+      <path d="M48 34c6-16 38-16 44 0"/>
+      <circle cx="63" cy="42" r="1"/><circle cx="79" cy="42" r="1"/>
+      <path d="M62 52q8 7 16 0"/>
+      <path d="M70 64v56"/>
+      <path d="M70 80l-24 24"/>
+      <path d="M70 80L150 92"/>
+      <path d="M70 120l-12 62M70 120l12 62"/>
+      <!-- flower -->
+      <g class="flower">
+        <path class="stem" d="M150 92l36 -4"/>
+        <circle class="petal" cx="196" cy="80" r="8"/><circle class="petal" cx="206" cy="90" r="8"/><circle class="petal" cx="196" cy="98" r="8"/><circle class="petal" cx="186" cy="90" r="8"/>
+        <circle class="core" cx="196" cy="89" r="5"/>
+      </g>
+      <!-- her -->
+      <circle class="fill" cx="270" cy="40" r="24"/>
+      <path d="M247 34c4-18 42-18 46 0"/>
+      <path d="M294 38c14 4 14 24 4 30"/>
+      <circle cx="262" cy="42" r="1"/><circle cx="278" cy="42" r="1"/>
+      <path d="M263 52q7 6 14 0"/>
+      <path d="M270 64v50"/>
+      <path d="M270 78l-34 10M270 78l24 22"/>
+      <path class="skirt" d="M270 108l-26 34h52z"/>
+      <path d="M258 142v40M282 142v40"/>
+    </svg>
+    <p id="msg"></p>
+    <div id="arena">
+      <button id="yes">Yes</button>
+      <button id="no">No</button>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var yes=document.getElementById('yes'),no=document.getElementById('no'),msg=document.getElementById('msg'),arena=document.getElementById('arena');
+  var tries=0;
+  var link='https://wa.me/2348129816599?text='+encodeURIComponent('Hi Abdulrazak, yes! I would love to go on a full date with you 💚');
+  var lines=['Are you sure? 🥺','Think again…','Last chance 😏'];
+  function go(){window.location.href=link;}
+  yes.addEventListener('click',go);
+  var spots=[[2,10],[62,10],[2,120],[62,120],[32,0],[32,125]];
+  function dodge(e){
+    if(tries>=3){go();return;}
+    e.preventDefault();
+    var w=arena.clientWidth-no.offsetWidth,h=arena.clientHeight-no.offsetHeight;
+    var s=spots[(tries*2+Math.floor(Math.random()*2))%spots.length];
+    no.style.left=Math.min(w,s[0]/100*arena.clientWidth)+'px';
+    no.style.top=Math.min(h,s[1])+'px';
+    msg.textContent=lines[tries]||'';
+    tries++;
+    if(tries>=3){
+      no.textContent='Yes';
+      no.style.background='var(--green)';
+      no.style.left='58%';no.style.top='60px';
+      msg.textContent='Yes or Yes 😌';
+    }
+  }
+  no.addEventListener('click',dodge);
+})();
+</script>
+</body>
+</html>
